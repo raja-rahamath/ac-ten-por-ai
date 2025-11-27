@@ -1,4 +1,4 @@
-# ac-ten-portal-ai
+# ac-ten-por-ai
 
 Customer Portal AI Bot for authenticated customers.
 
@@ -35,5 +35,5 @@ python -m src.main
 
 | Repo | Description |
 |------|-------------|
-| ac-ten-web | Customer Portal UI |
+| ac-ten-por | Customer Portal UI |
 | ac-ten-api | Tenant API |
