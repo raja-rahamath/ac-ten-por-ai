@@ -10,6 +10,9 @@ class Settings(BaseSettings):
     # Anthropic
     anthropic_api_key: str = ""
 
+    # OpenAI
+    openai_api_key: str = ""
+
     # Tenant API
     tenant_api_url: str = "http://localhost:4001"
 
